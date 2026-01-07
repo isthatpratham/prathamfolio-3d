@@ -10,10 +10,10 @@
 ## ✨ Features
 
 ### 🎮 Interactive 3D Keyboard
-- Custom-designed 3D keyboard model using **Spline**
+- Custom-designed 3D keyboard model using **Spline.**
 - Each keycap represents a different skill/technology
 - Hover interactions reveal skill details
-- Smooth animations powered by **GSAP**
+- Smooth animations powered by **GSAP.**
 - Responsive to scroll position with dynamic transformations
 
 ### 🎨 Stunning Animations
